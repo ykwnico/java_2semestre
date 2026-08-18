@@ -48,7 +48,6 @@ public class Main {
                 default -> {
                     println("Deu red padrin");
                 }
-
             }
         }
     }

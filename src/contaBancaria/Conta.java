@@ -42,6 +42,7 @@ public class Conta {
 
         } else if (sacar > saldo && sacar <= saldo + limite){
             this.limite = this.limite - (sacar - this.saldo);
+            this.saldo = 0;
 
             IO.println("Saque realizado.");
             IO.println("Saldo atual: " + this.saldo);
